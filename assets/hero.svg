@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 392" width="880" height="392" role="img" aria-labelledby="t d">
   <title id="t">Code Pet. Muzra Fatima, @MuzraFatima</title>
-  <desc id="d">A round blue cat mascot with big eyes and pink cheeks sitting on a starfield. Streak 1 of 13 weeks. 391 contributions this year, stage young. 10 of 52 weeks active. Top languages: Python, JavaScript, TypeScript, HTML.</desc>
+  <desc id="d">A round blue cat mascot with big eyes and pink cheeks sitting on a starfield. Streak 0 of 13 weeks. 391 contributions this year, stage young. 10 of 52 weeks active. Top languages: Python, JavaScript, TypeScript, HTML.</desc>
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="0.4" y2="1">
       <stop offset="0%" stop-color="#080A11"/>
@@ -131,7 +131,7 @@
   </g>
   <text x="34" y="44" fill="#9FB8D6" font-size="13" font-weight="600" letter-spacing="2.0" class="m">CODE PET &#183; @MUZRAFATIMA</text>
   <rect x="739" y="28" width="107" height="25" rx="12.5" fill="#4ADE80" fill-opacity=".17" stroke="#4ADE80" stroke-opacity=".6" stroke-width="1.2"/>
-  <text x="792.3" y="45" fill="#4ADE80" font-size="11.5" font-weight="700" text-anchor="middle" letter-spacing="1.0" class="m">STREAK 1/13</text>
+  <text x="792.3" y="45" fill="#4ADE80" font-size="11.5" font-weight="700" text-anchor="middle" letter-spacing="1.0" class="m">STREAK 0/13</text>
   <g transform="translate(440,186) scale(0.95)">
     <g class="cat">
       <g class="earL">
@@ -197,8 +197,8 @@
   <text x="34" y="348" fill="#FFFFFF" font-size="31" font-weight="700" class="f" font-style="italic">391</text>
   <text x="89.5" y="348" fill="#9FB8D6" font-size="14" font-weight="500" class="f">contributions this year &#183; young</text>
   <text x="34" y="372" fill="#9FB8D6" font-size="11.5" font-weight="400" class="m" opacity=".75">10/52 active weeks to go vivid</text>
-  <text x="846" y="328" fill="#9FB8D6" font-size="10.5" font-weight="600" text-anchor="end" letter-spacing="1.2" class="m">STREAK 1/13 WEEKS</text>
-  <rect x="591" y="340" width="15" height="15" rx="3.5" fill="#35D6FF" fill-opacity="0.95"/>
+  <text x="846" y="328" fill="#9FB8D6" font-size="10.5" font-weight="600" text-anchor="end" letter-spacing="1.2" class="m">STREAK 0/13 WEEKS</text>
+  <rect x="591" y="340" width="15" height="15" rx="3.5" fill="#13304F" fill-opacity="1"/>
   <rect x="611" y="340" width="15" height="15" rx="3.5" fill="#13304F" fill-opacity="1"/>
   <rect x="631" y="340" width="15" height="15" rx="3.5" fill="#13304F" fill-opacity="1"/>
   <rect x="651" y="340" width="15" height="15" rx="3.5" fill="#13304F" fill-opacity="1"/>

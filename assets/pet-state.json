@@ -11,7 +11,7 @@
   "pose": "sitting",
   "stage_label": "Young",
   "weeks_active": 8,
-  "streak": 1,
+  "streak": 0,
   "active_52": 10,
   "fed": 0,
   "langs": [
@@ -116,15 +116,6 @@
     }
   ],
   "care": [
-    [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
     [
       0,
       0,
@@ -349,12 +340,14 @@
       0,
       32,
       0
+    ],
+    [
+      0
     ]
   ],
   "last_day": "2026-11-27",
-  "generated": "2026-11-28 15:27 UTC",
+  "generated": "2026-11-29 15:28 UTC",
   "week_active": [
-    false,
     true,
     true,
     true,
@@ -366,6 +359,7 @@
     true,
     true,
     false,
-    true
+    true,
+    false
   ]
 }
