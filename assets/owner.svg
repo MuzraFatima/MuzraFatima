@@ -133,18 +133,8 @@
                 C-33,47 -53,28 -53,2 C-53,-24 -31,-44 0,-44 Z"
             fill="url(#furGrad)" stroke="#1878A8" stroke-width="2.2" stroke-linejoin="round"/>
       <ellipse cx="-18" cy="-20" rx="16" ry="11" fill="#FFFFFF" opacity=".16"/>
-      <g class="eye">
-        <ellipse cx="-17" cy="-7" rx="11" ry="12.5" fill="#FFFFFF"/>
-        <ellipse cx="-17" cy="-6" rx="6.6" ry="7.8" fill="#0B2B42"/>
-        <circle cx="-19.6" cy="-10.2" r="3.1" fill="#FFFFFF"/>
-        <circle cx="-14.0" cy="-1.8" r="1.6" fill="#FFFFFF" opacity=".9"/>
-      </g>
-      <g class="eye">
-        <ellipse cx="17" cy="-7" rx="11" ry="12.5" fill="#FFFFFF"/>
-        <ellipse cx="17" cy="-6" rx="6.6" ry="7.8" fill="#0B2B42"/>
-        <circle cx="14.4" cy="-10.2" r="3.1" fill="#FFFFFF"/>
-        <circle cx="20.0" cy="-1.8" r="1.6" fill="#FFFFFF" opacity=".9"/>
-      </g>
+      <path d="M-26,-8 C-22,-1 -12,-1 -8,-8" fill="none" stroke="#1878A8" stroke-width="3" stroke-linecap="round"/>
+      <path d="M8,-8 C12,-1 22,-1 26,-8" fill="none" stroke="#1878A8" stroke-width="3" stroke-linecap="round"/>
       <ellipse cx="-31" cy="9" rx="11" ry="7" fill="url(#cheekGrad)"/>
       <ellipse cx="31" cy="9" rx="11" ry="7" fill="url(#cheekGrad)"/>
       <path d="M-7,10 C-4,14.5 4,14.5 7,10" fill="none" stroke="#1878A8"

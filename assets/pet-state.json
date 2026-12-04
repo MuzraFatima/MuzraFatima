@@ -5,10 +5,10 @@
   "repo_count": 10,
   "stars": 0,
   "total": 391,
-  "last7": 32,
-  "mood": "happy",
+  "last7": 0,
+  "mood": "sleepy",
   "stage": "young",
-  "pose": "sitting",
+  "pose": "sleeping",
   "stage_label": "Young",
   "weeks_active": 8,
   "streak": 0,
@@ -346,11 +346,12 @@
       0,
       0,
       0,
+      0,
       0
     ]
   ],
   "last_day": "2026-11-27",
-  "generated": "2026-12-03 07:05 UTC",
+  "generated": "2026-12-04 14:44 UTC",
   "week_active": [
     true,
     true,
