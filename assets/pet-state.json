@@ -10,7 +10,7 @@
   "stage": "young",
   "pose": "sleeping",
   "stage_label": "Young",
-  "weeks_active": 5,
+  "weeks_active": 4,
   "streak": 0,
   "active_52": 10,
   "fed": 0,
@@ -116,15 +116,6 @@
     }
   ],
   "care": [
-    [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
     [
       0,
       0,
@@ -349,12 +340,14 @@
       0,
       0,
       0
+    ],
+    [
+      0
     ]
   ],
   "last_day": "2026-11-27",
-  "generated": "2026-12-26 12:54 UTC",
+  "generated": "2026-12-27 13:05 UTC",
   "week_active": [
-    true,
     false,
     false,
     false,
@@ -363,6 +356,7 @@
     true,
     false,
     true,
+    false,
     false,
     false,
     false,
